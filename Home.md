@@ -4,8 +4,12 @@
 - [トップページ](https://physical-management.herokuapp.com/)
 - [管理者画面](https://physical-management.herokuapp.com/admin)
 
-- 【BASIC認証】（ユーザー）`gyakuten` （パスワード） `rEFEBf2tTVddw*v2`
-- 【ログイン（管理者画面も共通）】（メールアドレス）`gyakutenn@dayo.com`（パスワード）}`8BxwoTwbxopWejE`
+- 【BASIC認証】
+
+（ユーザー）`gyakuten` （パスワード） `rEFEBf2tTVddw*v2`
+- 【ログイン（管理者画面も共通）】
+
+（メールアドレス）`gyakutenn@dayo.com`（パスワード）}`8BxwoTwbxopWejE`
 
 # 設計情報
 ## DB設計
