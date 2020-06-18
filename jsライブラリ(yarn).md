@@ -3,7 +3,8 @@
 |       グラフ表示      |       chart-js        ||
 |    カレンダー表示    |     flatpickr      |      |                                                                   
 |    UIフレームワーク    |     bootstrap      |      |                                                                   
-|    jqurery|     jqurery      |      |                                                                   
+|    jqurery|     jqurery      |      |
+| popper.js | popper.js||                                                                   
 
 
 
