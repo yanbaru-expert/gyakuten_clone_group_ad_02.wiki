@@ -4,7 +4,7 @@
 |    カレンダー表示    |     flatpickr      |      |                                                                   
 |    UIフレームワーク    |     bootstrap      |      |                                                                   
 |    jqurery|     jqurery      |      |
-| popper.js | popper.js||                                                                   
+| ポップオーバーライブラリ | popper.js||                                                                   
 
 
 
